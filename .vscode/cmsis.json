@@ -2,8 +2,11 @@
     "targetSet": {
         "Programs/A3ASM/A3ASM": {
             "activeTargetType": "ITSboard_Assembly"
+        },
+        "Programs/A5ASM/A5ASM": {
+            "activeTargetType": "ITSboard_Assembly"
         }
     },
-    "activeSolution": "../Programs/A3ASM/A3ASM.csolution.yml",
+    "activeSolution": "../Programs/A5ASM/A5ASM.csolution.yml",
     "activeTarget": "ITSboard_Assembly"
 }
